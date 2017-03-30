@@ -5,9 +5,9 @@ To compile it, you'll first want to install Lua Development for your Distro. For
 
 The Lua Editors are found in the HVH tab, you'll first have to select one of the Lua options from the Yaw/Pitch Dropdown menu's. Afterwards some textboxes will appear on the right. 
 
-Lua is interpreted as you type. You can see Syntax/Runtime and other errors in the CSGO Console. 
+Lua is interpreted as you type. If Debug Mode is on, you can see Syntax/Runtime and other errors in the CSGO Console. You can turn Debug mode off after you've got yourself a working script to please your _speed autism._
 
-The AA Option "Lua2" may seem redundant, but it can be used in case you wish to run a separate script for Fake/Actual Yaw. There are also Unclamped versions of the Lua AA options. Be warned that these Unclamped versions can get you untrusted on Valve servers.
+The AA Options "Lua2" and "LUA_UNCLAMPED2" may seem redundant, but they can be used in case you wish to run a separate script for Fake/Actual Yaw. Be warned that the Unclamped versions can get you untrusted on Valve servers.
 
 When making Lua, you are free to use variables, each AntiAim script is separated from one another. 
 
@@ -32,4 +32,9 @@ Backjitter
     `end`
 
 
+Backwards
+
+    `function angleY(lastAngle, angle)`
+        `return angle-180;`
+    `end`
 More...
