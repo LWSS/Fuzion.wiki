@@ -1,7 +1,7 @@
 Lua Scripting has been added so you can make your own AA's on the fly.
 It's also fun for screwing around with new memes. 
 
-To compile it, you'll first want to install Lua Development for your Distro. For me it was "lua-devel". Then go ahead and continue with the cmake . and make
+To compile it, you'll first want to install Lua Development for your Distro. For me(Fedora) it was "lua-devel". Then go ahead and continue with the cmake . and make
 
 The Lua Editors are found in the HVH tab, you'll first have to select one of the Lua options from the Yaw/Pitch Dropdown menu's. Afterwards some textboxes will appear on the right. 
 
