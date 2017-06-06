@@ -1,1 +1,1 @@
-Welcome to the AimTux wiki!
+Welcome to the Fuzion wiki!
