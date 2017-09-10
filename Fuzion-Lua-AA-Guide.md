@@ -20,21 +20,27 @@ The angle you are returning is the final angle that will be used for the current
 ## Examples
 Random in between Max up and Max Down
 
-    `function angleX(lastAngle, angle)`
-        `return math.random(-89,89);`
-    `end`
+```lua
+    function angleX(lastAngle, angle)
+        return math.random(-89,89);
+    end
+```
 
 
 Backjitter
 
-    `function angleY(lastAngle, angle)`
-        `return angle-math.random(140,220);`
-    `end`
+```lua
+    function angleY(lastAngle, angle)
+        return angle-math.random(140,220);
+    end
+```
 
 
 Backwards
 
-    `function angleY(lastAngle, angle)`
-        `return angle-180;`
-    `end`
+```lua
+    function angleY(lastAngle, angle)
+        return angle-180;
+    end
+```
 More...
